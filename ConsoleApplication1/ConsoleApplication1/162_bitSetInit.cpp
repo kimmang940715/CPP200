@@ -28,5 +28,5 @@ int main()
 	cout << "data2 any:" << data2.any() << endl;
 	cout << "data2 none : " << data2.none() << endl;
 
-	return 0;
+	return 0; 
 }
