@@ -29,26 +29,26 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
@@ -138,6 +138,158 @@
     <ClCompile Include="013_Namespace.cpp" />
     <ClCompile Include="014_Include.cpp" />
     <ClCompile Include="015_ScopingRule.cpp" />
+    <ClCompile Include="016_Char.cpp" />
+    <ClCompile Include="017_String.cpp" />
+    <ClCompile Include="018_Int.cpp" />
+    <ClCompile Include="019_Double.cpp" />
+    <ClCompile Include="020_Bool.cpp" />
+    <ClCompile Include="021_AdditiveOperator.cpp" />
+    <ClCompile Include="022_SymbolicOperator.cpp" />
+    <ClCompile Include="023_IncrementDecrementOperator.cpp" />
+    <ClCompile Include="024_RelationalOpertor.cpp" />
+    <ClCompile Include="025_LogicalOperator.cpp" />
+    <ClCompile Include="026_ConditionalOperator.cpp" />
+    <ClCompile Include="027_CommaOperator.cpp" />
+    <ClCompile Include="028_BItOperator.cpp" />
+    <ClCompile Include="029_CastOperator.cpp" />
+    <ClCompile Include="030_ExpllicitTransformation.cpp" />
+    <ClCompile Include="031_SizeOf.cpp" />
+    <ClCompile Include="032_NestedConditionals.cpp" />
+    <ClCompile Include="033_NestedConditionals1.cpp" />
+    <ClCompile Include="034_NestedFor.cpp" />
+    <ClCompile Include="035_UseForFindCharCount.cpp" />
+    <ClCompile Include="036_FindForEvenOdd.cpp" />
+    <ClCompile Include="037_SwitchCase.cpp" />
+    <ClCompile Include="038_WhileContinueBreak.cpp" />
+    <ClCompile Include="039_DoWhileContinueBreak.cpp" />
+    <ClCompile Include="040_ForGugudan.cpp" />
+    <ClCompile Include="041_ForFibonacciSequence.cpp" />
+    <ClCompile Include="042_ForPyramid.cpp" />
+    <ClCompile Include="043_CeilFloor.cpp" />
+    <ClCompile Include="044_Round.cpp" />
+    <ClCompile Include="045_AbsFabsPow.cpp" />
+    <ClCompile Include="046_ShareAndTheRest.cpp" />
+    <ClCompile Include="047_Sqrt.cpp" />
+    <ClCompile Include="048_Modf.cpp" />
+    <ClCompile Include="049_SrandAndRand.cpp" />
+    <ClCompile Include="050_RandomShuffle.cpp" />
+    <ClCompile Include="051_Localtime.cpp" />
+    <ClCompile Include="052_Difftime.cpp" />
+    <ClCompile Include="053_Compare.cpp" />
+    <ClCompile Include="054_Find.cpp" />
+    <ClCompile Include="055_Length.cpp" />
+    <ClCompile Include="056_UpperLower.cpp" />
+    <ClCompile Include="057_StringAssemble.cpp" />
+    <ClCompile Include="058_Insert.cpp" />
+    <ClCompile Include="059_Erase.cpp" />
+    <ClCompile Include="060_Move.cpp" />
+    <ClCompile Include="061_EraseRemove.cpp" />
+    <ClCompile Include="062_Replace.cpp" />
+    <ClCompile Include="063_Stoi.cpp" />
+    <ClCompile Include="064_Stringstream.cpp" />
+    <ClCompile Include="065_Sort.cpp" />
+    <ClCompile Include="066_Reverse.cpp" />
+    <ClCompile Include="067_ToString.cpp" />
+    <ClCompile Include="068_MinMax.cpp" />
+    <ClCompile Include="069_Pointer.cpp" />
+    <ClCompile Include="070_PointerValiable.cpp" />
+    <ClCompile Include="071_PointerArray.cpp" />
+    <ClCompile Include="072_LocalVailable.cpp" />
+    <ClCompile Include="073_GlobalValiable.cpp" />
+    <ClCompile Include="074_CallByValue.cpp" />
+    <ClCompile Include="075_CallByReference.cpp" />
+    <ClCompile Include="076_CallByAddress.cpp" />
+    <ClCompile Include="077_Const.cpp" />
+    <ClCompile Include="078_ConstPointer.cpp" />
+    <ClCompile Include="079_Enum.cpp" />
+    <ClCompile Include="080_EnumClass.cpp" />
+    <ClCompile Include="081_1and2degreeArray.cpp" />
+    <ClCompile Include="082_1Array.cpp" />
+    <ClCompile Include="083_1DgreeArrayArg.cpp" />
+    <ClCompile Include="084_2DgreeArray.cpp" />
+    <ClCompile Include="085_2DegreeArrayArg.cpp" />
+    <ClCompile Include="086_ArrayFill.cpp" />
+    <ClCompile Include="087_ArrayFill_n.cpp" />
+    <ClCompile Include="088_Struct.cpp" />
+    <ClCompile Include="089_StructAgree.cpp" />
+    <ClCompile Include="090_StructInit.cpp" />
+    <ClCompile Include="091_StructInit2.cpp" />
+    <ClCompile Include="092_StructInit3.cpp" />
+    <ClCompile Include="093_FileReadifstreamGet.cpp" />
+    <ClCompile Include="094_FilereadIfstreamGetline2.cpp" />
+    <ClCompile Include="095_filereadAll.cpp" />
+    <ClCompile Include="096_TextFileWrite.cpp" />
+    <ClCompile Include="097_Current_path.cpp" />
+    <ClCompile Include="098_Exists.cpp" />
+    <ClCompile Include="099_DirectoryIterator.cpp" />
+    <ClCompile Include="100_FileSystem.cpp" />
+    <ClCompile Include="101_FileCopyRemove.cpp" />
+    <ClCompile Include="102_Good.cpp" />
+    <ClCompile Include="103_FileSize.cpp" />
+    <ClCompile Include="104_Class.cpp" />
+    <ClCompile Include="105_ClassCreate.cpp" />
+    <ClCompile Include="106_ClassDuplicate.cpp" />
+    <ClCompile Include="107_DefaultClass.cpp" />
+    <ClCompile Include="108_ClassInit.cpp" />
+    <ClCompile Include="109_ClassDelete.cpp" />
+    <ClCompile Include="110_MemoryNewDelete.cpp" />
+    <ClCompile Include="111_StaticClass.cpp" />
+    <ClCompile Include="112_Hiding.cpp" />
+    <ClCompile Include="113_Encapsulation.cpp" />
+    <ClCompile Include="114_Inheritance.cpp" />
+    <ClCompile Include="115_ClassHasA.cpp" />
+    <ClCompile Include="116_ClassInheritance_IS_A.cpp" />
+    <ClCompile Include="117_ClassInheritance_Not_A.cpp" />
+    <ClCompile Include="118_FriendClass.cpp" />
+    <ClCompile Include="119_FriendFunction.cpp" />
+    <ClCompile Include="120FuncOverloding.cpp" />
+    <ClCompile Include="121_FunctionOverriding.cpp" />
+    <ClCompile Include="122_DefaultArg.cpp" />
+    <ClCompile Include="123_Type_tratis.cpp" />
+    <ClCompile Include="124_Type_tratis.cpp" />
+    <ClCompile Include="125_Type_tratis.cpp" />
+    <ClCompile Include="126_FuncTemplate.cpp" />
+    <ClCompile Include="127_ClassTemplate.cpp" />
+    <ClCompile Include="128_VariableFactorTempalte.cpp" />
+    <ClCompile Include="129_VariableFactorFunctionCstyle.cpp" />
+    <ClCompile Include="130_InlineFunction.cpp" />
+    <ClCompile Include="131_Exception.cpp" />
+    <ClCompile Include="132_Exception_Char_Int.cpp" />
+    <ClCompile Include="133_Exception_UserDefine_RuntimeError.cpp" />
+    <ClCompile Include="134_Thread.cpp" />
+    <ClCompile Include="135_Thread_Datach.cpp" />
+    <ClCompile Include="136_Atomic.cpp" />
+    <ClCompile Include="137_Atomic_Exchange.cpp" />
+    <ClCompile Include="138_Atomic_Compare_exchange_weak.cpp" />
+    <ClCompile Include="139_atomic_add_sub.cpp" />
+    <ClCompile Include="140_Typedef.cpp" />
+    <ClCompile Include="140_Using.cpp" />
+    <ClCompile Include="141_Auto.cpp" />
+    <ClCompile Include="143_Decltype.cpp" />
+    <ClCompile Include="144_Constexpr.cpp" />
+    <ClCompile Include="145_Pair.cpp" />
+    <ClCompile Include="146_Tuple.cpp" />
+    <ClCompile Include="147_tuple.cpp" />
+    <ClCompile Include="148_tuple.cpp" />
+    <ClCompile Include="149_tuple.cpp" />
+    <ClCompile Include="150_tuple.cpp" />
+    <ClCompile Include="151_tuple.cpp" />
+    <ClCompile Include="152_Vector.cpp" />
+    <ClCompile Include="153_Vector.cpp" />
+    <ClCompile Include="154_ContainerAndArrayCopy.cpp" />
+    <ClCompile Include="155_Iterator.cpp" />
+    <ClCompile Include="156_ListInsertSortMerge.cpp" />
+    <ClCompile Include="157_ListRemoveReverse.cpp" />
+    <ClCompile Include="158_ListMergeSplice.cpp" />
+    <ClCompile Include="159_ArrayFillAtAcopy.cpp" />
+    <ClCompile Include="160_MapInsertAt.cpp" />
+    <ClCompile Include="161_MapFindErase.cpp" />
+    <ClCompile Include="162_bitSetInit.cpp" />
+    <ClCompile Include="163_bitsetModify.cpp" />
+    <ClCompile Include="164_bitsetBItOper.cpp" />
+    <ClCompile Include="165_LambdaBasic.cpp" />
+    <ClCompile Include="166_LambdaConditionFind.cpp" />
+    <ClCompile Include="167_foreach.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

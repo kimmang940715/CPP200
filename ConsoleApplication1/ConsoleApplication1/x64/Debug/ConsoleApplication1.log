@@ -1,3 +1,390 @@
-﻿  014_Include.cpp
-C:\Users\borad\source\repos\CPP200\ConsoleApplication1\ConsoleApplication1\014_Include.cpp(12,11): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
-  ConsoleApplication1.vcxproj -> C:\Users\borad\source\repos\CPP200\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe
+﻿  003_Variable.cpp
+  001_Helloworld.cpp
+  002_PrintExample.cpp
+  005_ArithmeticOperations.cpp
+  004_Const.cpp
+  006_ArithmeticOperations1.cpp
+  007_Data.cpp
+  008_IfStatement.cpp
+  009_ForStatement.cpp
+  010_Array.cpp
+  011_Function.cpp
+  012_Comment.cpp
+  013_Namespace.cpp
+  014_Include.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\014_Include.cpp(12,11): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  015_ScopingRule.cpp
+  016_Char.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\016_Char.cpp(8,13): warning C4309: '초기화 중': 상수 값이 잘립니다.
+  017_String.cpp
+  018_Int.cpp
+  019_Double.cpp
+  020_Bool.cpp
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  021_AdditiveOperator.cpp
+  022_SymbolicOperator.cpp
+  023_IncrementDecrementOperator.cpp
+  024_RelationalOpertor.cpp
+  025_LogicalOperator.cpp
+  026_ConditionalOperator.cpp
+  027_CommaOperator.cpp
+  028_BItOperator.cpp
+  029_CastOperator.cpp
+  030_ExpllicitTransformation.cpp
+  031_SizeOf.cpp
+  032_NestedConditionals.cpp
+  033_NestedConditionals1.cpp
+  034_NestedFor.cpp
+  035_UseForFindCharCount.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\035_UseForFindCharCount.cpp(11,11): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  036_FindForEvenOdd.cpp
+  037_SwitchCase.cpp
+  038_WhileContinueBreak.cpp
+  039_DoWhileContinueBreak.cpp
+  040_ForGugudan.cpp
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  041_ForFibonacciSequence.cpp
+  042_ForPyramid.cpp
+  043_CeilFloor.cpp
+  044_Round.cpp
+  045_AbsFabsPow.cpp
+  046_ShareAndTheRest.cpp
+  047_Sqrt.cpp
+  048_Modf.cpp
+  049_SrandAndRand.cpp
+  050_RandomShuffle.cpp
+  051_Localtime.cpp
+  052_Difftime.cpp
+  053_Compare.cpp
+  054_Find.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\054_Find.cpp(10,10): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  055_Length.cpp
+  056_UpperLower.cpp
+  057_StringAssemble.cpp
+  058_Insert.cpp
+  059_Erase.cpp
+  060_Move.cpp
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  061_EraseRemove.cpp
+  062_Replace.cpp
+  063_Stoi.cpp
+  064_Stringstream.cpp
+  065_Sort.cpp
+  066_Reverse.cpp
+  067_ToString.cpp
+  068_MinMax.cpp
+  069_Pointer.cpp
+  070_PointerValiable.cpp
+  071_PointerArray.cpp
+  072_LocalVailable.cpp
+  073_GlobalValiable.cpp
+  074_CallByValue.cpp
+  075_CallByReference.cpp
+  076_CallByAddress.cpp
+  077_Const.cpp
+  078_ConstPointer.cpp
+  079_Enum.cpp
+  080_EnumClass.cpp
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  081_1and2degreeArray.cpp
+  082_1Array.cpp
+  083_1DgreeArrayArg.cpp
+  084_2DgreeArray.cpp
+  085_2DegreeArrayArg.cpp
+  086_ArrayFill.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\086_ArrayFill.cpp(25,23): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  087_ArrayFill_n.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\087_ArrayFill_n.cpp(26,23): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  088_Struct.cpp
+  089_StructAgree.cpp
+  090_StructInit.cpp
+  091_StructInit2.cpp
+  092_StructInit3.cpp
+  093_FileReadifstreamGet.cpp
+  094_FilereadIfstreamGetline2.cpp
+  095_filereadAll.cpp
+  096_TextFileWrite.cpp
+  097_Current_path.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\097_Current_path.cpp(5,21): error C2039: 'filesystem': 'std'의 멤버가 아닙니다.
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\iostream(19,1):
+      'std' 선언을 참조하십시오.
+  
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\097_Current_path.cpp(5,21): error C2878: 'filesystem': 같은 이름을 가진 네임스페이스 또는 클래스가 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\097_Current_path.cpp(9,38): error C2653: 'fs': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\097_Current_path.cpp(9,42): error C3861: 'current_path': 식별자를 찾을 수 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\097_Current_path.cpp(9,7): error C2593: 'operator <<'이(가) 모호합니다.
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(476,39):
+      'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_streambuf<char,std::char_traits<char>> *)'일 수 있습니다.
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(444,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(const void *)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(426,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long double)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(408,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(double)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(390,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(float)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(372,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned __int64)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(354,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(__int64)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(336,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned long)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(318,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(299,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned int)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(273,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(int)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(254,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned short)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(220,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(short)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(202,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(bool)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(196,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::ios_base &(__cdecl *)(std::ios_base &))'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(190,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ios<char,std::char_traits<char>> &(__cdecl *)(std::basic_ios<char,std::char_traits<char>> &))'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(185,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ostream<char,std::char_traits<char>> &(__cdecl *)(std::basic_ostream<char,std::char_traits<char>> &))'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(1027,32):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const std::error_code &)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(943,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,unsigned char)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(937,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const unsigned char *)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(932,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,signed char)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(926,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const signed char *)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(809,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,char)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(764,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const char *)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(728,32):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,char)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(684,32):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const char *)'
+      C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\097_Current_path.cpp(9,7):
+      인수 목록 '(std::basic_ostream<char,std::char_traits<char>>, <오류>)'을(를) 일치시키는 동안
+  
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\filesystem(12): warning STL4038: The contents of <filesystem> are available only with C++17 or later.
+  098_Exists.cpp
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\filesystem(12): warning STL4038: The contents of <filesystem> are available only with C++17 or later.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\098_Exists.cpp(5,16): error C2653: 'experimental': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\098_Exists.cpp(5,30): error C2878: 'filesystem': 같은 이름을 가진 네임스페이스 또는 클래스가 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\098_Exists.cpp(9,6): error C2653: 'fs': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\098_Exists.cpp(9,10): error C3861: 'exists': 식별자를 찾을 수 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\098_Exists.cpp(9,34): warning C4805: '==': 연산에 '<오류>' 형식과 'bool' 형식을 함께 사용하는 것은 안전하지 않습니다.
+  099_DirectoryIterator.cpp
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\filesystem(12): warning STL4038: The contents of <filesystem> are available only with C++17 or later.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\099_DirectoryIterator.cpp(6,16): error C2653: 'experimental': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\099_DirectoryIterator.cpp(6,30): error C2878: 'filesystem': 같은 이름을 가진 네임스페이스 또는 클래스가 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\099_DirectoryIterator.cpp(12,19): error C2653: 'fs': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\099_DirectoryIterator.cpp(12,13): error C2530: 'name': 참조를 초기화해야 합니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\099_DirectoryIterator.cpp(12,13): error C3531: 'name': 형식에 'auto'이(가) 포함된 기호에는 이니셜라이저가 있어야 합니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\099_DirectoryIterator.cpp(12,23): error C2146: 구문 오류: ';'이(가) 'directory_iterator' 식별자 앞에 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\099_DirectoryIterator.cpp(12,52): error C2143: 구문 오류: ';'이(가) ')' 앞에 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\099_DirectoryIterator.cpp(12,42): error C2451: 'std::string' 형식의 조건식은 유효하지 않습니다.
+      C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\099_DirectoryIterator.cpp(12,42):
+      이 변환을 수행할 수 있는 사용 가능한 사용자 정의 변환 연산자가 없거나 연산자를 호출할 수 없습니다.
+  
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\099_DirectoryIterator.cpp(14,3): error C2593: 'operator <<'이(가) 모호합니다.
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(476,39):
+      'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_streambuf<char,std::char_traits<char>> *)'일 수 있습니다.
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(444,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(const void *)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(426,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long double)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(408,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(double)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(390,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(float)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(372,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned __int64)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(354,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(__int64)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(336,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned long)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(318,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(long)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(299,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned int)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(273,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(int)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(254,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(unsigned short)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(220,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(short)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(202,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(bool)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(196,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::ios_base &(__cdecl *)(std::ios_base &))'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(190,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ios<char,std::char_traits<char>> &(__cdecl *)(std::basic_ios<char,std::char_traits<char>> &))'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(185,39):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::basic_ostream<char,std::char_traits<char>>::operator <<(std::basic_ostream<char,std::char_traits<char>> &(__cdecl *)(std::basic_ostream<char,std::char_traits<char>> &))'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(1027,32):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const std::error_code &)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(943,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,unsigned char)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(937,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const unsigned char *)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(932,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,signed char)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(926,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const signed char *)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(809,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,char)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(764,31):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const char *)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(728,32):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,char)'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\__msvc_ostream.hpp(684,32):
+      또는       'std::basic_ostream<char,std::char_traits<char>> &std::operator <<<char,std::char_traits<char>>(std::basic_ostream<char,std::char_traits<char>> &,const char *)'
+      C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\099_DirectoryIterator.cpp(14,3):
+      인수 목록 '(std::ostream, <오류>)'을(를) 일치시키는 동안
+  
+  100_FileSystem.cpp
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\filesystem(12): warning STL4038: The contents of <filesystem> are available only with C++17 or later.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\100_FileSystem.cpp(6,16): error C2653: 'experimental': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\100_FileSystem.cpp(6,30): error C2878: 'filesystem': 같은 이름을 가진 네임스페이스 또는 클래스가 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\100_FileSystem.cpp(10,2): error C2653: 'fs': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\100_FileSystem.cpp(10,6): error C3861: 'create_directory': 식별자를 찾을 수 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\100_FileSystem.cpp(11,2): error C2653: 'fs': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\100_FileSystem.cpp(11,6): error C2672: 'std::copy': 일치하는 오버로드된 함수가 없습니다.
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xutility(5168,21):
+      '_OutIt std::copy(_InIt,_InIt,_OutIt)'일 수 있습니다.
+          C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\100_FileSystem.cpp(11,6):
+          '_OutIt std::copy(_InIt,_InIt,_OutIt)': 3개의 인수가 필요합니다. 2개가 제공되었습니다.
+  
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\100_FileSystem.cpp(12,2): error C2653: 'fs': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\100_FileSystem.cpp(13,2): error C2653: 'fs': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\100_FileSystem.cpp(13,6): error C3861: 'removw': 식별자를 찾을 수 없습니다.
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  101_FileCopyRemove.cpp
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\filesystem(12): warning STL4038: The contents of <filesystem> are available only with C++17 or later.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\101_FileCopyRemove.cpp(6,16): error C2653: 'experimental': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\101_FileCopyRemove.cpp(6,30): error C2878: 'filesystem': 같은 이름을 가진 네임스페이스 또는 클래스가 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\101_FileCopyRemove.cpp(10,2): error C2653: 'fs': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\101_FileCopyRemove.cpp(10,6): error C2672: 'std::copy': 일치하는 오버로드된 함수가 없습니다.
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xutility(5168,21):
+      '_OutIt std::copy(_InIt,_InIt,_OutIt)'일 수 있습니다.
+          C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\101_FileCopyRemove.cpp(10,6):
+          '_OutIt std::copy(_InIt,_InIt,_OutIt)': 3개의 인수가 필요합니다. 2개가 제공되었습니다.
+  
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\101_FileCopyRemove.cpp(11,2): error C2653: 'fs': 클래스 또는 네임스페이스 이름이 아닙니다.
+  102_Good.cpp
+  103_FileSize.cpp
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\filesystem(12): warning STL4038: The contents of <filesystem> are available only with C++17 or later.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\103_FileSize.cpp(5,16): error C2653: 'experimental': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\103_FileSize.cpp(5,30): error C2878: 'filesystem': 같은 이름을 가진 네임스페이스 또는 클래스가 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\103_FileSize.cpp(9,13): error C2653: 'fs': 클래스 또는 네임스페이스 이름이 아닙니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\103_FileSize.cpp(9,17): error C3861: 'file_size': 식별자를 찾을 수 없습니다.
+  104_Class.cpp
+  105_ClassCreate.cpp
+  106_ClassDuplicate.cpp
+  107_DefaultClass.cpp
+  108_ClassInit.cpp
+  109_ClassDelete.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\109_ClassDelete.cpp(9,2): error C4430: 형식 지정자가 없습니다. int로 가정합니다. 참고: C++에서는 기본 int를 지원하지 않습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\109_ClassDelete.cpp(9,2): warning C4183: 'TempClass': 반환 형식이 없습니다. 'int'를 반환하는 멤버 함수로 간주됩니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\109_ClassDelete.cpp(14,3): error C2523: 'TempClss::~TempClass': 소멸자 태그가 일치하지 않습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\109_ClassDelete.cpp(22,2): error C2065: 'TempClass': 선언되지 않은 식별자입니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\109_ClassDelete.cpp(22,13): error C2065: 'temp_class': 선언되지 않은 식별자입니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\109_ClassDelete.cpp(22,30): error C2061: 구문 오류: 식별자 'TempClass'
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\109_ClassDelete.cpp(23,9): error C2065: 'temp_class': 선언되지 않은 식별자입니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\109_ClassDelete.cpp(23,2): error C2541: 'delete': 포인터가 아닌 개체를 삭제할 수 없습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\109_ClassDelete.cpp(24,2): error C2065: 'temp_class': 선언되지 않은 식별자입니다.
+  110_MemoryNewDelete.cpp
+  111_StaticClass.cpp
+  112_Hiding.cpp
+  113_Encapsulation.cpp
+  114_Inheritance.cpp
+  115_ClassHasA.cpp
+  116_ClassInheritance_IS_A.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\116_ClassInheritance_IS_A.cpp(24,7): error C2065: 'i_landload': 선언되지 않은 식별자입니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\116_ClassInheritance_IS_A.cpp(24,21): warning C4805: '==': 연산에 '<오류>' 형식과 'bool' 형식을 함께 사용하는 것은 안전하지 않습니다.
+  117_ClassInheritance_Not_A.cpp
+  118_FriendClass.cpp
+  119_FriendFunction.cpp
+  120FuncOverloding.cpp
+  코드를 생성하고 있습니다...
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\112_Hiding.cpp(51,1): error C4716: 'main_112': 값을 반환해야 합니다.
+  컴파일하고 있습니다...
+  121_FunctionOverriding.cpp
+  122_DefaultArg.cpp
+  123_Type_tratis.cpp
+  124_Type_tratis.cpp
+  125_Type_tratis.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\125_Type_tratis.cpp(9,52): error C3878: 구문 오류: 예기치 않은 토큰 'z'이(가) 'expression' 다음에 있습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\125_Type_tratis.cpp(9,2): error C7510: 'type': 종속적 형식 이름은 'typename' 접두사와 함께 사용해야 합니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\125_Type_tratis.cpp(11,16): error C2065: 'type1': 선언되지 않은 식별자입니다.
+  126_FuncTemplate.cpp
+  127_ClassTemplate.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\127_ClassTemplate.cpp(15,48): error C2760: 구문 오류: 여기서 ';'은(는) 예상치 못한 오류였습니다. 예상된 오류는 ')'였습니다
+      C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\127_ClassTemplate.cpp(15,48):
+      템플릿 인스턴스화 컨텍스트(가장 오래된 인스턴스화 컨텍스트)가
+          C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\127_ClassTemplate.cpp(8,7):
+          클래스 템플릿 'TemplateData'을(를) 컴파일하는 동안
+  
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\127_ClassTemplate.cpp(15,50): error C2065: 'i': 선언되지 않은 식별자입니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\127_ClassTemplate.cpp(15,53): error C2760: 구문 오류: 여기서 ')'은(는) 예상치 못한 오류였습니다. 예상된 오류는 ';'였습니다
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\127_ClassTemplate.cpp(15,53): error C3878: 구문 오류: 예기치 않은 토큰 ')'이(가) 'expression-statement' 다음에 있습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\127_ClassTemplate.cpp(17,35): error C2065: 'i': 선언되지 않은 식별자입니다.
+  128_VariableFactorTempalte.cpp
+  129_VariableFactorFunctionCstyle.cpp
+  130_InlineFunction.cpp
+  131_Exception.cpp
+  132_Exception_Char_Int.cpp
+  133_Exception_UserDefine_RuntimeError.cpp
+  134_Thread.cpp
+  135_Thread_Datach.cpp
+  136_Atomic.cpp
+  137_Atomic_Exchange.cpp
+  138_Atomic_Compare_exchange_weak.cpp
+  139_atomic_add_sub.cpp
+  140_Typedef.cpp
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  140_Using.cpp
+  141_Auto.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\141_Auto.cpp(20,24): warning C4244: '인수': 'double'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\141_Auto.cpp(20,19): warning C4244: '인수': 'double'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  143_Decltype.cpp
+  144_Constexpr.cpp
+  145_Pair.cpp
+  146_Tuple.cpp
+  147_tuple.cpp
+  148_tuple.cpp
+  149_tuple.cpp
+  150_tuple.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\150_tuple.cpp(1,10): error C1083: 포함 파일을 열 수 없습니다. 'stdafx.h': No such file or directory
+  151_tuple.cpp
+  152_Vector.cpp
+  153_Vector.cpp
+  154_ContainerAndArrayCopy.cpp
+  155_Iterator.cpp
+  156_ListInsertSortMerge.cpp
+  157_ListRemoveReverse.cpp
+  158_ListMergeSplice.cpp
+  159_ArrayFillAtAcopy.cpp
+  160_MapInsertAt.cpp
+  코드를 생성하고 있습니다...
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\141_Auto.cpp(26,1): error C4716: 'main_142': 값을 반환해야 합니다.
+  컴파일하고 있습니다...
+  161_MapFindErase.cpp
+  162_bitSetInit.cpp
+  163_bitsetModify.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\163_bitsetModify.cpp(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  164_bitsetBItOper.cpp
+  165_LambdaBasic.cpp
+  166_LambdaConditionFind.cpp
+C:\Users\borad\Documents\CPP200\ConsoleApplication1\ConsoleApplication1\166_LambdaConditionFind.cpp(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  167_foreach.cpp
+  코드를 생성하고 있습니다...
